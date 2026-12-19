@@ -1,0 +1,9 @@
+{
+  "id": "paseo-worktrunk",
+  "name": "Worktrunk",
+  "description": "Create, remove and restore Paseo worktrees with Worktrunk (wt) so .config/wt.toml hooks run.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.22.0"
+  }
+}
