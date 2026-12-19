@@ -6,4 +6,4 @@ It only takes over repositories that have `.config/wt.toml` at the repository ro
 
 Worktrees land where Worktrunk's `worktree-path` template puts them, not under `~/.paseo/worktrees`. Hooks are approved automatically (`--yes`) for trusted checkouts and skipped (`--no-hooks`) for untrusted ones such as fork pull requests. Removal keeps the branch so Paseo can restore an archived workspace. The plugin also sets `wt list` activity markers while an agent works or waits.
 
-Requires Worktrunk 0.82 or later on the daemon `PATH`, or `WORKTRUNK_BIN` set in the daemon environment. Based on the Apache-2.0 `plugin-examples/worktrunk` example in the Paseo repository.
+Requires Worktrunk 0.82 or later on the daemon `PATH`, or `WORKTRUNK_BIN` set in the daemon environment. Derived from the Apache-2.0 Worktrunk example in the Paseo repository.

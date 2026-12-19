@@ -1,0 +1,13 @@
+paseo-worktrunk
+Copyright 2026 Anwar Abdullah
+
+This product is derived from the Worktrunk plugin example in Paseo
+(https://github.com/getpaseo/paseo/tree/main/plugin-examples/worktrunk),
+Copyright (c) 2025-present Mohamed Boudra, licensed under the Apache
+License, Version 2.0.
+
+Changes from the original example:
+- Worktree creation and restore are opt-in per repository: the plugin only
+  takes over repositories that have a project `.config/wt.toml`, and other
+  repositories keep Paseo's built-in Git worktrees.
+- Packaged as a standalone plugin with its own manifest, overview and README.

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Derived from Paseo's plugin-examples/worktrunk (Copyright (c) 2025-present Mohamed Boudra).
+// Modified by Anwar Abdullah, 2026: added the per-repository `.config/wt.toml` opt-in. See NOTICE.
 import { existsSync, lstatSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { delimiter, join } from "node:path";
@@ -113,7 +116,7 @@ function parseSwitchOutput(stdout: string): SwitchJsonOutput {
  * Report whether a repository opted in to Worktrunk with a project `.config/wt.toml`.
  * Repositories without it keep Paseo's built-in Git worktrees unchanged.
  *
- * @example usesWorktrunk("/home/me/Wayfindr/bundle-backend") // true when .config/wt.toml exists
+ * @example usesWorktrunk("/home/me/code/my-app") // true when .config/wt.toml exists
  */
 export function usesWorktrunk(repoRoot: string | null): boolean {
   return repoRoot !== null && existsSync(join(repoRoot, PROJECT_CONFIG_PATH));

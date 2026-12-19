@@ -1,13 +1,14 @@
 {
   "name": "paseo-worktrunk",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "files": [
     "paseo-plugin.json",
     "OVERVIEW.md",
-    "OVERVIEW.*.md",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
     "index.server.ts",
-    "index.server.tsx",
     "server/"
   ],
   "scripts": {
@@ -18,5 +19,12 @@
     "@types/node": "^20.9.0",
     "typescript": "^5.9.3",
     "zod": "^4.4.3"
+  },
+  "description": "Create, remove and restore Paseo worktrees with Worktrunk (wt) so .config/wt.toml hooks run.",
+  "license": "Apache-2.0",
+  "author": "Anwar Abdullah",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anwarabdullahn/paseo-worktrunk.git"
   }
 }

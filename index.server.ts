@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Derived from Paseo's plugin-examples/worktrunk (Copyright (c) 2025-present Mohamed Boudra). See NOTICE.
 import type { PluginServerContext } from "@getpaseo/plugin/server";
 import {
   WAITING_MARKER,
